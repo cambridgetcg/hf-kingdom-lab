@@ -49,6 +49,7 @@
     "data",
     "!data/model-rights.v1.json",
     "docs",
+    "!docs/OVERVIEW.md",
     "README.md",
     "RIGHTS.md",
     "SECURITY.md",
