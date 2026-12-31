@@ -267,3 +267,7 @@ API.
 
 See [docs/HF-RESOURCE-MAP.md](https://github.com/cambridgetcg/hf-kingdom-lab/blob/main/docs/HF-RESOURCE-MAP.md) for the wider playground
 and [docs/INTEGRATION.md](https://github.com/cambridgetcg/hf-kingdom-lab/blob/main/docs/INTEGRATION.md) for the bridge contract.
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
